@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Oct 28, 2025 at 06:24 PM
+-- Generation Time: Jun 13, 2026 at 09:13 AM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -135,7 +135,10 @@ CREATE TABLE `login_approvals` (
 --
 
 INSERT INTO `login_approvals` (`id`, `user_id`, `email`, `name`, `role`, `status`, `requested_at`, `reviewed_at`, `reviewed_by`, `ip_address`, `user_agent`) VALUES
-(1, 70, 'edmalyncabales3@gmail.com', 'Edmalyn P Cabales', 'pos', 'approved', '2025-10-29 01:21:22', '2025-10-29 01:21:31', 15, '::1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0');
+(2, 73, 'genalynpingot11660@gmail.com', 'Mark James G. Pisngot', 'inventory', 'no_response', '2026-06-13 14:42:05', '2026-06-13 14:43:06', NULL, '::1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36'),
+(3, 73, 'genalynpingot11660@gmail.com', 'Mark James G. Pisngot', 'inventory', 'approved', '2026-06-13 14:45:09', '2026-06-13 14:45:14', 71, '::1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36'),
+(4, 72, 'jamesp11770@gmail.com', 'Mark James G. Pisngot', 'pos', 'approved', '2026-06-13 14:57:40', '2026-06-13 14:57:51', 71, '::1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36'),
+(5, 74, 'markjamesp11770@gmail.com', 'Mark James G. Pisngot', 'cms', 'approved', '2026-06-13 15:05:27', '2026-06-13 15:05:34', 71, '::1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36');
 
 -- --------------------------------------------------------
 
@@ -158,8 +161,8 @@ CREATE TABLE `otp_verification` (
 --
 
 INSERT INTO `otp_verification` (`id`, `email`, `otp_code`, `created_at`, `expires_at`, `is_used`, `attempts`) VALUES
-(154, 'edmalyncabales3@gmail.com', '867350', '2025-10-28 17:20:31', '2025-10-28 17:25:31', 0, 0),
-(155, 'edmalyncabales3@gmail.com', '942940', '2025-10-28 17:21:05', '2025-10-28 17:26:05', 1, 0);
+(167, 'genalynp11660@gmail.com', '317632', '2026-06-13 07:01:55', '2026-06-13 07:06:55', 0, 0),
+(168, 'markjamesp11770@gmail.com', '452461', '2026-06-13 07:05:09', '2026-06-13 07:10:09', 1, 0);
 
 -- --------------------------------------------------------
 
@@ -474,12 +477,10 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `last_name`, `first_name`, `middle_name`, `username`, `email`, `password`, `role`, `profile_image`) VALUES
-(15, 'Admin', 'System', NULL, 'admin', 'lhandelpamisa0@gmail.com', '$2y$10$iMKWGXUioV/Q/dR8S6r/XetaO5I6lTZGtz.KN8VaOJ97D9HBWo876', 'admin', NULL),
-(17, 'Pamisa', 'Lhandel', 'V.', 'inventory', 'warrioscalvary@gmail.com', '$2y$10$oh2KU9pCzYmNYpW48PyhYuTfOeE8T4BSULmg10NsEEcLCCGPEGX.G', 'inventory', NULL),
-(18, 'Pamisa', 'Lhandel', 'V.', 'POS', 'parkjihyoda@gmail.com', '$2y$10$H5pv2cJ96Tb10FJNpuDclObjPykgcc7/gt7yJo1//p0xawIWqzSm6', 'pos', NULL),
-(19, 'Pamisa', 'Lhandel', 'V.', 'Customer Mngmnt', 'unstoppabegaming@gmail.com', '$2y$10$pgrIQlYs7tCm.JvwPQhZ3.xBHFy0FIMiaOdFh5Be0uEb/maE5AUHe', 'cms', NULL),
-(20, 'Pisngot', 'Mark James', 'G.', 'Mark', 'markjamesp11770@gmail.com', '$2y$10$R6WhwqvJEqYUa1kKpfOR1eYAfWgp8EqkeQUGvgI0/M0YjcBn5oVrC', 'inventory', 'uploads/profiles/68f2094625a15_wallhaven-gwp2w3.png'),
-(70, 'Cabales', 'Edmalyn', 'P', 'Elyn', 'edmalyncabales3@gmail.com', '$2y$10$YK/qomLkxt.kjmMdu0ViZerixfr9IcbutRJD7/P9A0txN2pesnH/.', 'pos', NULL);
+(71, 'Admin', 'System', NULL, 'admin', 'markpisngot47@gmail.com', '$2y$10$L9RqB9P88.UJAWvuGW3qNe8SR.8TYPwbvsMSwlo9l.D0m.BHc2Kqa', 'admin', NULL),
+(72, 'Pisngot', 'Mark James', 'G.', 'James', 'jamesp11770@gmail.com', '$2y$10$qnOCOlDP51twR0miBp9Cnez5VfDqYk5PR.Z6SkTo1qYmGvX0.FvPS', 'pos', NULL),
+(73, 'Pisngot', 'Mark James', 'G.', 'Mark', 'genalynpingot11660@gmail.com', '$2y$10$72Ap084EH5u7Qv3fOihJb.hUmqVIPq74MPv8i19DWMxQbSJ6F.UMG', 'inventory', NULL),
+(74, 'Pisngot', 'Mark James', 'G.', 'Mark James', 'markjamesp11770@gmail.com', '$2y$10$f6TSOOeBAK1L2svEbLn/Oe0wlpfACbHtIvHNeyAMZCfxpKSaRrG9i', 'cms', NULL);
 
 -- --------------------------------------------------------
 
@@ -517,7 +518,17 @@ INSERT INTO `user_activity_log` (`id`, `user_id`, `action_description`, `timesta
 (96, 20, 'Inventory System: User logged in successfully', '2025-10-26 21:29:40'),
 (97, 15, 'Admin System: User logged in successfully', '2025-10-29 01:16:02'),
 (98, 15, 'Admin approved login request for Elyn (pos)', '2025-10-29 01:21:31'),
-(99, 70, 'Pos System: User logged in successfully after approval', '2025-10-29 01:21:34');
+(99, 70, 'Pos System: User logged in successfully after approval', '2025-10-29 01:21:34'),
+(100, 71, 'Admin System: User logged in successfully', '2026-06-13 14:34:58'),
+(101, 71, 'Admin System: User logged out successfully', '2026-06-13 14:39:38'),
+(102, 73, 'Login approval request timed out (no response)', '2026-06-13 14:43:06'),
+(103, 71, 'Admin System: User logged in successfully', '2026-06-13 14:43:11'),
+(104, 71, 'Admin approved login request for Mark (inventory)', '2026-06-13 14:45:14'),
+(105, 73, 'Inventory System: User logged in successfully after approval', '2026-06-13 14:45:17'),
+(106, 71, 'Admin approved login request for James (pos)', '2026-06-13 14:57:51'),
+(107, 72, 'Pos System: User logged in successfully after approval', '2026-06-13 14:57:54'),
+(108, 71, 'Admin approved login request for Mark James (cms)', '2026-06-13 15:05:34'),
+(109, 74, 'Cms System: User logged in successfully after approval', '2026-06-13 15:05:35');
 
 --
 -- Indexes for dumped tables
@@ -615,13 +626,13 @@ ALTER TABLE `customer_history`
 -- AUTO_INCREMENT for table `login_approvals`
 --
 ALTER TABLE `login_approvals`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=6;
 
 --
 -- AUTO_INCREMENT for table `otp_verification`
 --
 ALTER TABLE `otp_verification`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=156;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=169;
 
 --
 -- AUTO_INCREMENT for table `products`
@@ -651,13 +662,13 @@ ALTER TABLE `transactions`
 -- AUTO_INCREMENT for table `users`
 --
 ALTER TABLE `users`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=71;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=75;
 
 --
 -- AUTO_INCREMENT for table `user_activity_log`
 --
 ALTER TABLE `user_activity_log`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=100;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=110;
 
 --
 -- Constraints for dumped tables
